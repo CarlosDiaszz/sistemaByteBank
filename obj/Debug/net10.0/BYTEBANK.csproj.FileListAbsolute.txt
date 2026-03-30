@@ -1,0 +1,15 @@
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\bin\Debug\net10.0\BYTEBANK.exe
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\bin\Debug\net10.0\BYTEBANK.deps.json
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\bin\Debug\net10.0\BYTEBANK.runtimeconfig.json
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\bin\Debug\net10.0\BYTEBANK.dll
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\bin\Debug\net10.0\BYTEBANK.pdb
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.AssemblyInfoInputs.cache
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.AssemblyInfo.cs
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.csproj.CoreCompileInputs.cache
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.sourcelink.json
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.dll
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\refint\BYTEBANK.dll
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.pdb
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\BYTEBANK.genruntimeconfig.cache
+C:\Users\CarlosJosedaSilvaDia\Desktop\BYTEBANK\obj\Debug\net10.0\ref\BYTEBANK.dll
